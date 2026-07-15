@@ -1,0 +1,6 @@
+{
+  "name": "AI Sentiment Analysis Dashboard",
+  "description": "An enterprise-grade real-time customer feedback sentiment analysis and NLP intelligence dashboard powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
